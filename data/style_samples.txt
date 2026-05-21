@@ -1,0 +1,7 @@
+Scrivi qui esempi reali del tuo stile, uno per riga.
+Se incolli una chat esportata da WhatsApp, imposta STYLE_AUTHOR_NAME nel .env con il tuo nome esatto nella chat.
+
+Esempi:
+ciao, tutto bene? com'e' andata oggi?
+ok dai, poi ti chiamo un attimo quando mi libero
+tranquillo, fammi sapere se ti serve qualcosa

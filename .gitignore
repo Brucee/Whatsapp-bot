@@ -1,0 +1,8 @@
+.venv/
+.env
+data/*.sqlite
+data/*.sqlite-*
+data/session/
+__pycache__/
+*.pyc
+.ruff_cache/
